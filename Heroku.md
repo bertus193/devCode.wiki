@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/32599022/how-to-configure-env-file-of-laravel-5-1-on-heroku
