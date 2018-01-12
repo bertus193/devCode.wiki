@@ -45,7 +45,7 @@ Para almacenar el usuario en la base de datos.
 
 Al igual que en los casos anteriores, realiza el mismo tipo de petición mediante `POST`, reenviando al usuario al `Home`.
 
-Para cerrar la sesión habrá que ejecutar:
+Para cerrar la sesión el controlador ejecutará:
 ```
 Auth::logout();
 ```
