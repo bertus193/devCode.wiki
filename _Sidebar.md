@@ -1,0 +1,13 @@
+Proyecto
+
+* [Inicio](https://github.com/bertus193/devCode/wiki)
+* [Problemas encontrados](https://github.com/bertus193/devCode/wiki/Problemas-encontrados)
+
+Iteración 1
+
+* [Diagrama UML](https://github.com/bertus193/devCode/wiki/Diagrama-UML)
+* [Base de datos](https://github.com/bertus193/devCode/wiki/Base-de-Datos)
+  - [Relaciones entre modelos](https://github.com/bertus193/devCode/wiki/Relaciones-de-Clases)
+
+
+Iteración 2
