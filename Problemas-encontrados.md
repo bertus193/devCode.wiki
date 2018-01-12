@@ -22,7 +22,7 @@ En caso se querer probar la API desde herramientas externas, como por ejemplo, P
 
 Permitiendo una llamada POST desde POSTMan si es requerido.
 
-# Recargar clases
+# Clases no encontradas
 
 Si se descarga una rama o se utilizan cambios o nuevas clases de otras ramas e indica que alguna clase no existe, se debe ejecutar:
 
