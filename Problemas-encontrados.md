@@ -1,4 +1,4 @@
-# Peticiones POST
+# Peticiones POST
 
 Surge un problema a la hora de hacer una petición POST. Por seguridad, Laravel indica que debe indicarse como cabecera un token especial llamado `CSRF Protection` como se indica en su [wiki](https://laravel.com/docs/5.4/csrf)
 
