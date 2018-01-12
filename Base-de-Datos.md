@@ -1,3 +1,19 @@
+## Instalación
+
+En este caso se ha optado por una base de datos MySQL.
+
+Para la conexión de laravel con la base de datos se debe modificar el archivo `.env` indicando:
+```
+DB_CONNECTION = mysql
+DB_HOST = 127.0.0.1
+DB_PORT = 3306
+DB_DATABASE = devCode
+DB_USERNAME = username
+DB_PASSWORD = password
+```
+
+## Uso de la base de datos
+
 Para crear una tabla en la base de datos se utilizarán las herramientas aportadas por el Framework, en este caso, se aportan varias herramientas concentradas en la carpeta `database` del proyecto.
 
 En este caso, se utilizará una biblioteca de datos ya preparada para poder poner en marcha el proyecto con datos ficticios en la máxima brevedad posible.
