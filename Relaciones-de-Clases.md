@@ -37,4 +37,14 @@ $user->cursos
 
 ## Uno a muchos
 
-Para realizar esta 
+Para realizar esta relación, al igual que en la relación muchos a muchos, se debe implentar en la migración:
+```
+Nombre de tabla: 'tabla1'
+
+$table->integer('tabla2_id')->unsigned();
+$table->foreign('tabla2_id')->references('id')->on('tabla2')->onDelete('cascade');
+```
+Además, se añade la clave ajena que apunte a la otra tabla indicando que se borre si es borrado la fila de `tabla2`.
+
+
+
