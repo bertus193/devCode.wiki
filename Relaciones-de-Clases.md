@@ -34,3 +34,7 @@ Se podrán acceder a sus corriespondientes relaciones con tabla2 (tabla2 = curso
  ```
 $user->cursos
 ```
+
+## Uno a muchos
+
+Para realizar esta 
