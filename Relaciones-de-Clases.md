@@ -46,5 +46,21 @@ $table->foreign('tabla2_id')->references('id')->on('tabla2')->onDelete('cascade'
 ```
 Además, se añade la clave ajena que apunte a la otra tabla indicando que se borre si es borrado la fila de `tabla2`.
 
+Además en los modelos se debe añadir:
+
+Modelo1:
+```
+public function datoTabla2(){
+        return $this->belongsTo('App\Models\ModeloTabla2');
+}
+```
+
+Modelo2:
+```
+public function datosTabla1(){
+        return $this->hasMany('App\Models\ModeloTabla1');
+}
+```
+
 
 
