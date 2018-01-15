@@ -29,3 +29,16 @@ Si se descarga una rama o se utilizan cambios o nuevas clases de otras ramas e i
 ```
 $ php artisan optimize
 ```
+
+# Rutas no válidas
+
+Dependiendo de la máquina donde se ejecute y su configuración a veces existen problemas con las rutas indicando:
+```
+Not Found
+
+The requested URL /devCode/public/cursos was not found on this server.
+```
+Para arreglarlo, se deberá utilizar en la URL el parámetro index.php:
+```
+http://127.0.0.1/devCode/public/index.php/cursos/
+```
