@@ -1,8 +1,8 @@
-## 1. Estructura del proyecto.
+# 1. Estructura del proyecto.
 
 El proyecto contendrá la siguiente estructura:
 
-### Modelos
+## Modelos
 
  en la carpeta `app/Models`:
   - Cada modelo utilizará el namespace `App\Models;`.
@@ -17,13 +17,13 @@ El proyecto contendrá la siguiente estructura:
         ],
 ```
 
-### Views
+## Views
 
 Las vistas se dividirán en:
   - Páginas en la carpeta `resources/views/pages`.
   - Items en subcarpetas `resources/views/subcarpeta`.
 
-### Rutas
+## Rutas
 
 - Tendrán como nombre model.metodo.
 - Seguirá un esquema APIRest, por tanto, las URL se tratarán como modelos y si se desea un usuario en concreto se utilizará:
@@ -34,7 +34,7 @@ Las vistas se dividirán en:
 /users/id/accionAUsuario
 ```
 
-## 2. Estructura de la web.
+# 2. Estructura de la web.
 
 Las páginas serán imprimidas a través de los controladores mediante el nombre showPage, siendo Page el nombre de la página que se desea mostrar. 
 
@@ -73,7 +73,7 @@ Layout como esqueleto de la web, por tanto, tiene la siguiente estructura:
 </html>
 ```
 
-## 3. Peticiones.
+# 3. Peticiones.
 
 Las peticiones al servidor se harán mediante JSON, por tanto, si se desea realizar una peticion JQuery habrá que indicar:
 ```
