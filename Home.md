@@ -6,5 +6,5 @@ Proyecto web `devCode`
 
 Usuarios de prueba:
 
-user@example.org - secret
-admin@example.org - secret
+* user@example.org - secret
+* admin@example.org - secret
