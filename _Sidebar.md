@@ -2,19 +2,25 @@ Proyecto
 
 * [Inicio](https://github.com/bertus193/devCode/wiki)
 * [Problemas encontrados](https://github.com/bertus193/devCode/wiki/Problemas-encontrados)
+* Ejemplo de ejecución
 
 Iteración 1
 
 * [Diagrama UML](https://github.com/bertus193/devCode/wiki/Diagrama-UML)
-* [Base de datos](https://github.com/bertus193/devCode/wiki/Base-de-Datos)
-  - [Relaciones entre modelos](https://github.com/bertus193/devCode/wiki/Relaciones-de-Clases)
+* [Estructura del proyecto](https://github.com/bertus193/devCode/wiki/Estructura-del-proyecto)
+* [Estructura de la web](https://github.com/bertus193/devCode/wiki/Estructura-de-la-web)
+
 
 
 Iteración 2
 
+* [Base de datos](https://github.com/bertus193/devCode/wiki/Base-de-Datos)
+  - [Relaciones entre modelos](https://github.com/bertus193/devCode/wiki/Relaciones-de-Clases)
 * [Registro, Login y Logout](https://github.com/bertus193/devCode/wiki/Login-y-Logout)
-* [Notificaciones](https://github.com/bertus193/devCode/wiki/Vistas)
+* [Peticiones](https://github.com/bertus193/devCode/wiki/Peticiones)
+
 
 Iteración 3
 
+* [Notificaciones](https://github.com/bertus193/devCode/wiki/Vistas)
 * Niveles de navegación y rangos
