@@ -1,18 +1,15 @@
-Para la puesta en marcha del proyecto se necesitará configurar la base de datos como se especifica [aquí](https://github.com/bertus193/devCode/wiki/Base-de-Datos).
+El proyecto una vez descargado se deberán seguir los siguientes pasos:
 
-Se deberá copiar el proyecto a la ruta localhost predeterminada del sistema (o la carpeta `/public/` linkeada).
+- Ser copiado en la carpeta donde se situe el `localhost` de la máquina que lo ejecute.
+  * Para este primer paso tan solo es necesario copiar la carpeta `/public`, por tanto, si se crea un `link` a dicha carpeta en la carpeta donde se situe el servidor `localhost` será suficiente.
+- Configurar la base de datos como indica en el siguiente [enlace](https://github.com/bertus193/devCode/wiki/Base-de-Datos).
 
-Una vez configurada, se migrará la base de datos mediante el comando
-
-```
-$ php artisan migrate
-```
-
-Y se rellenarán las tablas con los datos correspondientes:
-```
-$ php artisan db:seed
-```
 
 Y ya está la web funcionado!
 
 [http://127.0.0.1/devCode/public/index.php](http://127.0.0.1/devCode/public/index.php)
+
+Usuarios de prueba:
+
+- user@example.org - secret
+- admin@example.org - secret
