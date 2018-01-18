@@ -48,5 +48,5 @@ Para ello, las páginas heredarán de `admin` y ya no lo harán de `layout`.
 ```
 El encargado de heredar de `layout` por tanto, será `admin`, éste como en el punto anterior, poseerá la herencia de `layout` y tendrá la sección `page`.
 
-Por último, `admin` llamará a la sección `adminPage`.
+Por último, `admin` llamará a la sección `adminPage` para mostrar el cuerpo de la página del panel de administración que se encuentre el usuario.
 
