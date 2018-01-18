@@ -49,3 +49,10 @@ Por defecto, laravel añade dicha columna a las tablas, si no ha sido añadida, 
 ```
 public $timestamps = false;
 ```
+
+## Asociaciones oneToMany
+
+Para asignar una variable en la clase Many-To-One, en este caso, por ejemplo, tutorial, se debe asociar un objeto del tipo de la relación como se indica a continuación:
+```
+$tutorial->author()->associate(Author::find(9));
+```
