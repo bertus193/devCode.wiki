@@ -1,11 +1,12 @@
 Globales:
 - Que se envíe una petición `POST` y no `GET` en caso de ser requerido.
+- Que el objeto indicado como `id` no exista.
 
 ## Editar tutorial
 
 - Que sea un nuevo tutorial:
-  * Solo debe admitir `new`.
-- Que el tutorial indicado como `id` no exista.
+  * Solo debe admitir `new` en la dirección URL.
+  * El nombre de un tutorial no se puede repetir.
 
 ## Usuario
 
