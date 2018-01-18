@@ -3,6 +3,7 @@ Proyecto
 * [Inicio](https://github.com/bertus193/devCode/wiki)
 * [Problemas encontrados](https://github.com/bertus193/devCode/wiki/Problemas-encontrados)
 * [Puesta en marcha](https://github.com/bertus193/devCode/wiki/Puesta-en-marcha/)
+* [Ejemplos de ejecución](https://github.com/bertus193/devCode/wiki/Vistas)
 
 Iteración 1
 
