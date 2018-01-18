@@ -22,6 +22,6 @@ Iteración 2
 
 Iteración 3
 
-* [Notificaciones](https://github.com/bertus193/devCode/wiki/Vistas)
+* [Notificaciones](https://github.com/bertus193/devCode/wiki/Notificaciones)
 * [Rangos de usuario](https://github.com/bertus193/devCode/wiki/Rangos-de-usuario)
 * [Control de errores](https://github.com/bertus193/devCode/wiki/Control-de-errores)
