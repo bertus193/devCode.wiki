@@ -1,0 +1,12 @@
+Cada usuario tiene un rango:
+
+- 0: Usuario normal (Por defecto).
+- 1: Administrador.
+
+La principal funcionalidad del rango es permitir acceder al panel de administración del sitio web.
+Ésto es controlado en:
+
+- Menú `/resources/views/menu/header-menu.blade.php`.
+- Vista principal de administración `/resources/views/admin.blade.php`.
+
+En este segundo caso se ha optado por ser controlado directamente en la vista para evitar el duplicamiento de código, en un principio debería ser comprobado en cada método.
