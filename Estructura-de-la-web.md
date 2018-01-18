@@ -1,4 +1,4 @@
-# Estructura de la web.
+## Estructura parte pública/privada
 
 Las páginas serán imprimidas a través de los controladores mediante el nombre showPage, siendo Page el nombre de la página que se desea mostrar. 
 
@@ -36,3 +36,17 @@ Layout como esqueleto de la web, por tanto, tiene la siguiente estructura:
     </body>
 </html>
 ```
+
+## Estructura administración
+
+El panel de administración contará con una capa más, la cuál mostrará secciones que engloban todo el panel de administración.
+
+Para ello, las páginas heredarán de `admin` y ya no lo harán de `layout`.
+```
+@extends('admin')
+@section('adminPage')
+```
+El encargado de heredar de `layout` por tanto, será `admin`, éste como en el punto anterior, poseerá la herencia de `layout` y tendrá la sección `page`.
+
+Por último, `admin` llamará a la sección `adminPage`.
+
