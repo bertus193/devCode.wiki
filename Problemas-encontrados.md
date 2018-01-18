@@ -43,7 +43,7 @@ Para arreglarlo, se deberá utilizar en la URL el parámetro index.php:
 http://127.0.0.1/devCode/public/index.php/cursos/
 ```
 
-## Columna `updated_at`
+## Columna updated_at
 
 Por defecto, laravel añade dicha columna a las tablas, si no ha sido añadida, en el modelo se debe añadir:
 ```
