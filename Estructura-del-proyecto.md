@@ -1,5 +1,3 @@
-# Estructura del proyecto.
-
 El proyecto contendrá la siguiente estructura:
 
 ## Modelos
@@ -20,8 +18,12 @@ El proyecto contendrá la siguiente estructura:
 ## Views
 
 Las vistas se dividirán en:
-  - Páginas en la carpeta `resources/views/pages`.
-  - Items en subcarpetas `resources/views/subcarpeta`.
+- Páginas en la carpeta `resources/views/pages`.
+  * Vistas de acceso público en: `resources/views/pages/public`.
+  * Vistas de acceso de usuario: `resources/views/pages/user`.
+  * Vistas de administración: `resources/views/pages/admin`.
+- Items en subcarpetas `resources/views/subcarpeta`.
+- Vista principal + Vista admin principal en `resources/views/`.
 
 ## Rutas
 
