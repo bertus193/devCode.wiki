@@ -24,3 +24,4 @@ Iteración 3
 
 * [Notificaciones](https://github.com/bertus193/devCode/wiki/Vistas)
 * Niveles de navegación y rangos
+* [Control de errores](https://github.com/bertus193/devCode/wiki/Control-de-errores)
