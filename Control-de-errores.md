@@ -5,8 +5,9 @@ Globales:
 ## Editar tutorial
 
 - Que sea un nuevo tutorial:
-  * Solo debe admitir `new` en la dirección URL.
-  * El nombre de un tutorial no se puede repetir.
+- Solo debe admitir `new` en la dirección URL.
+- El nombre de un tutorial no se puede repetir.
+- Los campos no estén vacíos.
 
 ## Usuario
 
