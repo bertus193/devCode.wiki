@@ -4,7 +4,7 @@ Surge un problema a la hora de hacer una petición POST. Por seguridad, Laravel 
 
 Para ello, debe añadirse como HEADER de la web:
 ```
-// /resources/views/layout.blade.php
+// File: /resources/views/layout.blade.php
 <meta name="csrf-token" content="{{ csrf_token() }}" />
 ```
 Una vez se tiene dicho token se podrá utilizar en una petición AJAX mediante JQUERY:
@@ -16,7 +16,7 @@ headers: {
 
 En caso se querer probar la API desde herramientas externas, como por ejemplo, POSTMan debe eliminarse el control de dicho token en laravel, para ello, se debe comentar la siguiente línea:
 ```
-// /app/Http/Kernel.php
+// File: /app/Http/Kernel.php
             \App\Http\Middleware\VerifyCsrfToken::class,
 ```
 
