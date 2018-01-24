@@ -10,3 +10,25 @@ Alguna de sus características:
 - Soporte para el caché
 - Soporte para MVC
 - Usa componentes de Symfony
+
+## Instalación
+Inicialmentes empezamos instalando la herramienta **composer** para la administración de dependencias en PHP. Le permite declarar las bibliotecas de las que depende el proyecto y las administrará.
+Laravel utiliza Composer para administrar las dependencias. Es por esto que que debemos asegurarnos tenerlo instalado antes de usar Laravel.
+```
+composer global require "laravel/installer"
+```
+Una vez instalado laravel podemos empezar a trabajar en nuestro proyecto. Con el siguiente comando crearemos una nueva instalación de laravel en el directorio especificado y que contendrá todas las dependencias necesarias.
+```
+laravel new DevCode
+```
+También podemos crear el proyecto con el siguiente comando.
+```
+composer create-project --prefer-dist laravel/laravel DevCode
+```
+Para desplegar el proyecto podemos usar el servidor de desarrollo incorporado en PHP con
+```
+php artisan serve
+```
+Alternativamente podemos instalar otro servidor a través de la herramienta xampp.
+
+XAMPP es un entorno de desarrollo del lenguaje PHP que incluye un servidor web. Ofrece todo lo que necesitas para crear y publicar una página web: un servidor web Apache, la base de datos MariaDB con soporte MySQL, software de desarrollo PHP, y soporte de Perl.
