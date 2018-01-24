@@ -2,6 +2,7 @@ Proyecto
 
 * [Inicio](https://github.com/bertus193/devCode/wiki)
 * [Descripcion](https://github.com/bertus193/devCode/wiki/Descripci%C3%B3n)
+  - [Descripcion tecnologica](https://github.com/bertus193/devCode/wiki/Descripcion-tecnologica)
   - [Descripcion de la web](https://github.com/bertus193/devCode/wiki/Descripcion-de-la-web)
 * [Descripcion tecnologica](https://github.com/bertus193/devCode/wiki/Descripcion-tecnologica)
   - [Ventajas Laravel](https://github.com/bertus193/devCode/wiki/Ventajas-Laravel)
