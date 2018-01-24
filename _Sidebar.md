@@ -2,6 +2,7 @@ Proyecto
 
 * [Inicio](https://github.com/bertus193/devCode/wiki)
 * [Descripcion](https://github.com/bertus193/devCode/wiki/Descripci%C3%B3n)
+  - [Descripcio de la web](https://github.com/bertus193/devCode/wiki/Descripci%C3%B3n-de-la-web)
 * [Problemas encontrados](https://github.com/bertus193/devCode/wiki/Problemas-encontrados)
 * [Puesta en marcha](https://github.com/bertus193/devCode/wiki/Puesta-en-marcha/)
 * [Ejemplos de ejecución](https://github.com/bertus193/devCode/wiki/Vistas)
