@@ -1,7 +1,8 @@
 Cada usuario tiene un rango:
 
 - 0: Usuario normal (Por defecto).
-- 1: Administrador.
+- 1: Usuario premium.
+- 2: Administrador.
 
 La principal funcionalidad del rango es permitir acceder al panel de administración del sitio web.
 Ésto es controlado en:
