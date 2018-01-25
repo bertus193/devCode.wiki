@@ -1,4 +1,3 @@
-# Ventajas de usar Laravel
 Trabajando con laravel como framework de base en el desarrollo de los proyectos web obtenemos :
 - Reducción  de costos y tiempos en el desarrollo y mantenimiento.
 - Curva de aprendizaje relativamente Baja (en comparación con otros framework Php).
