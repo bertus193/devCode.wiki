@@ -1,4 +1,3 @@
-# Descripción
 Este proyecto es la continuación de la primera parte de las prácticas de **Ingeniería Web** del curso 2017-2018. Como recordatorio lo que se pretendía conseguir era llevar a cabo un proceso de ingeniería inversa sobre un sitio web en el que básicamente se pretende conseguir:
 - Seleccionar un subconjunto de funcionalidades de la página web lo suficientemente abarcable.
 - Describir de manera breve y clara el subconjunto seleccionado en forma de un modelo conceptual WebML.
