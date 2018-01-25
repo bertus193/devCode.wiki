@@ -2,8 +2,8 @@ Proyecto
 
 * [Inicio](https://github.com/bertus193/devCode/wiki)
 * [Descripción](https://github.com/bertus193/devCode/wiki/Descripci%C3%B3n)
-* [Descripción tecnológica](https://github.com/bertus193/devCode/wiki/Descripcion-tecnologica)
   - [Descripción de la web](https://github.com/bertus193/devCode/wiki/Descripcion-de-la-web)
+* [Descripción tecnológica](https://github.com/bertus193/devCode/wiki/Descripcion-tecnologica)
   - [Ventajas de Laravel](https://github.com/bertus193/devCode/wiki/Ventajas-Laravel)
 * [Problemas encontrados](https://github.com/bertus193/devCode/wiki/Problemas-encontrados)
 * [Puesta en marcha](https://github.com/bertus193/devCode/wiki/Puesta-en-marcha/)
