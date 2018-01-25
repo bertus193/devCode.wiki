@@ -4,6 +4,12 @@ Cada usuario tiene un rango:
 - 1: Usuario premium.
 - 2: Administrador.
 
+Planes premium:
+
+- 1: Anual.
+- 2: Mensual.
+- 3: Gratuito.
+
 La principal funcionalidad del rango es permitir acceder al panel de administración del sitio web.
 Ésto es controlado en:
 
