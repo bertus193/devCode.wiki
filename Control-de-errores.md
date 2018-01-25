@@ -12,6 +12,7 @@ Globales:
 ## Planes
 
 - No se debe perder el rango de administrador al cambiar a cualquier plan.
+- El rango del usuario debe corresponderse con el plan correspondiente.
 
 ## Usuario
 
