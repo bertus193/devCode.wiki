@@ -1,3 +1,4 @@
+## Laravel
 Laravel es un framework de código abierto para desarrollar aplicaciones y servicios web con PHP 5 y PHP 7. El objetivo de Laravel es el de ser un framework que permita el uso de una sintaxis refinada y expresiva para crear código de forma sencilla, evitando el “código espagueti” y permitiendo multitud de funcionalidades. Aprovecha todo lo bueno de otros frameworks y utiliza las características de las últimas versiones de PHP.
 La mayor parte de su estructura está formada por dependencias, especialmente de Symfony, lo que implica que el desarrollo de Laravel dependa también del desarrollo de sus dependencias.
 Alguna de sus características:
@@ -29,4 +30,8 @@ php artisan serve
 ```
 Alternativamente podemos instalar otro servidor a través de la herramienta xampp.
 
-XAMPP es un entorno de desarrollo del lenguaje PHP que incluye un servidor web. Ofrece todo lo que necesitas para crear y publicar una página web: un servidor web Apache, la base de datos MariaDB con soporte MySQL, software de desarrollo PHP, y soporte de Perl.
+**XAMPP** es un entorno de desarrollo del lenguaje PHP que incluye un servidor web. Ofrece todo lo que necesitas para crear y publicar una página web: un servidor web Apache, la base de datos MariaDB con soporte MySQL, software de desarrollo PHP, y soporte de Perl.
+
+## Bootstrap
+Bootstrap es un framework basado en HTML, CSS y JavaScript para crear webs responsive, es decir, 100% adaptables a todo tipo de dispositivos móviles. 
+Es una herramienta de código abierto y que gracias a su diseño de 12 columnas conseguimos adaptar nuestro contenido a los distintos tamaños de pantalla. Además soporta las versiones de HTML y CSS, posee un código limpio y optimizado para que tu web cargue lo más rápido posible. Y es compatible con los navegadores más populares como safari, chrome, firefox, explorer y opera.
