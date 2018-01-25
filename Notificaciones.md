@@ -1,5 +1,3 @@
-# Notificaciones
-
 En cuanto a mensajes que se puedan producir durante la interacción del usuario por el website se ha decidido por abstraer el método que produce dichas notificaciones, los métodos serán:
 ```
 //FILE: /public/js/devCode.js
