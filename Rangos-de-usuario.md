@@ -8,7 +8,7 @@ Planes premium:
 
 - 1: Anual.
 - 2: Mensual.
-- 3: Gratuito.
+- 3: Gratuito (Por defecto).
 
 La principal funcionalidad del rango es permitir acceder al panel de administración del sitio web.
 Ésto es controlado en:
