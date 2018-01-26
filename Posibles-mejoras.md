@@ -1,4 +1,3 @@
-# Posibles mejoras
 Algunas mejoras a nivel funcional:
 - Mejorar el catálogo de de cursos añadiendo una mayor variedad de los mismos
 - Proporcionar contenido a los cursos y blogs (tutoriales y tv) con su respectivos temas, recursos, ejercicios y examen final. 
