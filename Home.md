@@ -8,3 +8,5 @@ Usuarios de prueba:
 
 * user@example.org - secret
 * admin@example.org - secret
+
+Wiki en formato PDF (26-01-2018): [devCode.pdf](https://github.com/bertus193/devCode/files/1667075/devCode.pdf)
