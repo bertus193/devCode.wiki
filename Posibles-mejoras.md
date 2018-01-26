@@ -7,6 +7,6 @@ Algunas mejoras a nivel funcional:
 - Proporcionar al administrador de mayor maniobrabilidad para poder gestionar la web como se haría en un sistema real.
 
 En cuanto a nivel de diseño algunas posibles mejoras podrían ser:
-- Singleton para poder usar un usuario global
-- Implementar factorías para poder agrupar los tutoriales y tv en Comunidad.
+- **Singleton** para poder establecer un usuario global en el `Controller` el cuál sea establecido una sola vez.
+- **Factory** para poder agrupar los tutoriales y tv en Comunidad.
 
