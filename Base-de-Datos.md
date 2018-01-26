@@ -6,7 +6,7 @@ Se debe renombrar el fichero `.env.example` a `.env`.
 
 En windows: `$ rename ".env.example" ".env"`.
 
-En linux: `$ mv ".env.example" ".env"`
+En linux: `$ mv ".env.example" ".env"`.
 
 Para la conexión de laravel con la base de datos se debe modificar el archivo `.env` indicando:
 ```
