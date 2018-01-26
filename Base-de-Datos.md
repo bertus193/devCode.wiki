@@ -18,6 +18,12 @@ DB_USERNAME = username
 DB_PASSWORD = password
 ```
 
+Se puede crear una base de datos mediante la secuencia de comandos:
+```
+$ CREATE USER 'devcode'@'localhost' IDENTIFIED BY 'secret';
+$ GRANT ALL PRIVILEGES ON *.* TO 'devcode'@'localhost' WITH GRANT OPTION;
+```
+
 ## Uso de la base de datos
 
 Para crear una tabla en la base de datos se utilizarán las herramientas aportadas por el Framework, en este caso, se aportan varias herramientas concentradas en la carpeta `database` del proyecto.
