@@ -13,6 +13,7 @@ Proyecto
 Iteración 1
 
 * [Diagrama UML](https://github.com/bertus193/devCode/wiki/Diagrama-UML)
+* [Mockup](https://github.com/bertus193/devCode/wiki/Mockup)
 * [Estructura del proyecto](https://github.com/bertus193/devCode/wiki/Estructura-del-proyecto)
 * [Estructura de la web](https://github.com/bertus193/devCode/wiki/Estructura-de-la-web)
 
